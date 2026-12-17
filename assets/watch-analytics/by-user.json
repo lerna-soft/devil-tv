@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:03:45.285Z",
+  "generatedAt": "2026-12-17T07:06:12.342Z",
   "users": [
     {
       "userEmail": "henry8812@gmail.com",
@@ -1344,6 +1344,36 @@
           "maxProgressValue": 0,
           "maxProgressPercent": 0,
           "lastSeenAt": "2026-05-12T23:59:08Z"
+        }
+      },
+      "avgPlaybackProgress": 0
+    },
+    {
+      "userEmail": "test@test.com",
+      "userName": "testtest",
+      "role": "viewer",
+      "createdAt": "2026-12-17T02:41:02.011Z",
+      "updatedAt": "2026-12-17T02:41:04Z",
+      "totalEvents": 1,
+      "totalStarts": 1,
+      "totalCompletions": 0,
+      "totalPlaybackProgress": 0,
+      "uniqueContentCount": 1,
+      "lastActivityAt": "2026-12-17T02:41:04Z",
+      "completedContentIds": [],
+      "inProgressContentIds": [],
+      "content": {
+        "tt6439752": {
+          "contentId": "tt6439752",
+          "imdbId": "tt6439752",
+          "tmdbId": "71694",
+          "title": "Snowfall",
+          "type": "series",
+          "playCount": 1,
+          "completed": false,
+          "maxProgressValue": 0,
+          "maxProgressPercent": 0,
+          "lastSeenAt": "2026-12-17T02:41:04Z"
         }
       },
       "avgPlaybackProgress": 0

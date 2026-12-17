@@ -1,0 +1,62 @@
+{
+  "email": "test@test.com",
+  "name": "testtest",
+  "updatedAt": "2026-12-17T02:41:04Z",
+  "progress": {
+    "tt6439752": {
+      "imdbId": "tt6439752",
+      "tmdbId": "71694",
+      "lastSeason": 1,
+      "lastEpisode": 2,
+      "progress": 0,
+      "lastProgress": 0,
+      "updatedAt": "2026-12-17T02:41:04Z",
+      "watched": {
+        "s1e2": {
+          "startedAt": "2026-12-17T02:41:04.068Z",
+          "completedAt": "",
+          "lastProgress": 0
+        }
+      }
+    }
+  },
+  "preferences": {},
+  "lastWatch": {
+    "imdbId": "tt6439752",
+    "tmdbId": "71694",
+    "season": 1,
+    "episode": 2,
+    "progress": 0,
+    "updatedAt": "2026-12-17T02:41:04Z"
+  },
+  "lastSelection": null,
+  "history": [
+    {
+      "eventId": "test@test.com:tt6439752:s1e2:started:2026-12-17T02:41:04Z",
+      "contentId": "tt6439752",
+      "episodeKey": "s1e2",
+      "userEmail": "test@test.com",
+      "userName": "testtest",
+      "imdbId": "tt6439752",
+      "tmdbId": "71694",
+      "title": "Snowfall",
+      "type": "series",
+      "season": 1,
+      "episode": 2,
+      "progress": 0,
+      "eventType": "started",
+      "playerStatus": "playing",
+      "startedAt": "2026-12-17T02:41:04.068Z",
+      "completedAt": "",
+      "updatedAt": "2026-12-17T02:41:04Z",
+      "country": "HR",
+      "countryName": "Croatia",
+      "city": "Brela",
+      "region": "Split-Dalmatia",
+      "device": "desktop",
+      "browser": "Chrome",
+      "locale": "en-US",
+      "timezone": "Europe/Zagreb"
+    }
+  ]
+}

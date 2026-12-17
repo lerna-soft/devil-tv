@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-17T01:03:45.278Z",
+  "generatedAt": "2026-12-17T07:06:12.338Z",
   "events": [
+    {
+      "eventId": "test@test.com:tt6439752:s1e2:started:2026-12-17T02:41:04Z",
+      "contentId": "tt6439752",
+      "episodeKey": "s1e2",
+      "userEmail": "test@test.com",
+      "userName": "testtest",
+      "imdbId": "tt6439752",
+      "tmdbId": "71694",
+      "title": "Snowfall",
+      "type": "series",
+      "season": 1,
+      "episode": 2,
+      "progress": 0,
+      "progressValue": 0,
+      "progressPercent": 0,
+      "eventType": "started",
+      "playerStatus": "playing",
+      "startedAt": "2026-12-17T02:41:04.068Z",
+      "completedAt": "",
+      "updatedAt": "2026-12-17T02:41:04Z"
+    },
     {
       "eventId": "henry8812@gmail.com:tt12593682:s1e1:started:2026-10-31T22:11:22Z",
       "contentId": "tt12593682",

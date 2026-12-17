@@ -1,0 +1,29 @@
+{
+  "email": "test@test.com",
+  "name": "testtest",
+  "updatedAt": "2026-12-17T02:41:04Z",
+  "lastWatch": {
+    "imdbId": "tt6439752",
+    "tmdbId": "71694",
+    "season": 1,
+    "episode": 2,
+    "progress": 0,
+    "updatedAt": "2026-12-17T02:41:04Z"
+  },
+  "lastSelection": null,
+  "preferences": {},
+  "titles": [
+    "tt6439752"
+  ],
+  "progress": {
+    "tt6439752": {
+      "imdbId": "tt6439752",
+      "tmdbId": "71694",
+      "lastSeason": 1,
+      "lastEpisode": 2,
+      "progress": 0,
+      "lastProgress": 0,
+      "updatedAt": "2026-12-17T02:41:04Z"
+    }
+  }
+}

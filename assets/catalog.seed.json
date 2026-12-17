@@ -1,6 +1,6 @@
 {
-  "version": 440,
-  "generatedAt": "2026-07-08T07:25:42.935Z",
+  "version": 441,
+  "generatedAt": "2026-12-17T02:41:06.156Z",
   "source": {
     "provider": "tmdb",
     "strategy": "top_per_year",
@@ -29393,6 +29393,22 @@
       "releaseDate": null,
       "overview": "ReleaseDate:",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BYWZkZGE5ZDEtZTUzNS00YzIyLTkyYjctMTk5YTYwZDczYTViXkEyXkFqcGc@._V1_.jpg",
+      "backdropUrl": null,
+      "genres": [],
+      "watchProviders": {
+        "region": "CO",
+        "flatrate": []
+      }
+    },
+    {
+      "type": "movie",
+      "tmdbId": "286603",
+      "imdbId": null,
+      "title": "Hószakadás",
+      "year": 1974,
+      "releaseDate": null,
+      "overview": "ReleaseDate: 1974-08-12",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/4osbk2oxEplJYdFev3coKyIeVTy.jpg",
       "backdropUrl": null,
       "genres": [],
       "watchProviders": {
